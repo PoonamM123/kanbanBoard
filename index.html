@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kanban</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="popup" onclick="">
+        <div class="form">
+            <label>
+                Task Name <input type="text" id="taskname">
+            </label>
+             <label >
+                Task Work <input type="text" id="taskwork">
+            </label>
+            <button type="submit" class="btn formbtn" onclick="create()">Submit</button>
+        </div>
+    </div>
+    <div class="main-div">
+        <div class="nav">
+            <h1>
+                Kanban
+            </h1>
+            <button class="show btn" onclick="showData()">
+                Add list 
+            </button>
+        </div>
+        <div class="content-box">
+            <div class="box">
+                <div class="box-h">
+                    <h1 class="">Pending...</h1>
+                    <h2 class="count1">count</h1>
+                </div>
+                <div class="container pending">
+                    <div class="task" draggable="true">
+                        <div>
+                            <h1>task</h1>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia tenetur ad quisquam?</p>
+                        </div>
+                        <button class="btn" onclick="deleteData">delete</button>
+                    </div>
+                    <div class="task" draggable="true">
+                        <div>
+                            <h1>task</h1>
+                            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Mollitia tenetur ad quisquam?</p>
+                        </div>
+                        <button class="btn">delete</button>
+                    </div>
+                </div>    
+            </div>
+            <div class="box">
+                <div class="box-h">
+                    <h1 class="">In Progress . . .</h1>
+                    <h2 class="count2">count</h2   >
+                </div>
+                <div class="container Progress">
+
+                </div>
+            </div>
+            <div class="box">
+                <div class="box-h">
+                    <h1 class="">Completed . . .</h1>
+                    <h2 class="count3">count</h2>
+                </div>
+                <div class="container Completed">
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
